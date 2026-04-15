@@ -1,0 +1,13 @@
+backend/.venv/
+backend/__pycache__/
+backend/**/*.pyc
+backend/talentmatch.db
+backend/app/data/*.index
+backend/app/data/*.npy
+
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+.DS_Store
+Thumbs.db
